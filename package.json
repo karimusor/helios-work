@@ -1,0 +1,14 @@
+{
+  "name": "helios-work",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n back,front -c blue,green \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start:back": "npm --prefix backend start",
+    "start:front": "npm --prefix frontend start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

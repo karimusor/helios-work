@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/deposer-cv/page": "app/deposer-cv/page.js",
+  "/page": "app/page.js",
+  "/candidats/page": "app/candidats/page.js",
+  "/rh/page": "app/rh/page.js",
+  "/candidat/parametres/page": "app/candidat/parametres/page.js",
+  "/candidat/mes-candidatures/page": "app/candidat/mes-candidatures/page.js"
+}
